@@ -41,7 +41,7 @@ attained (by $\lbrace 1,\dots,k\rbrace$). Since $k(k+1)$ is even, $k(k+1) < 2p$ 
 ## The proof
 
 The proof follows Balandraud's polynomial-method argument (*Addition theorems in
-$\mathbb{F}_p$ via the polynomial method*, arXiv:1702.06419), specialised to zero-sum-free sets,
+$`\mathbb{F}_p`$ via the polynomial method*, arXiv:1702.06419), specialised to zero-sum-free sets,
 on top of Mathlib's Combinatorial Nullstellensatz. A reverse form of the Nullstellensatz shows
 that the key coefficient is nonzero, by exhibiting a grid on which the polynomial vanishes at
 every point but one; no coefficient is computed. The header of `Balandraud/Proof.lean` describes
