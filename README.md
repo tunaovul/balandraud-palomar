@@ -27,7 +27,7 @@ theorem Balandraud.selfridge_conjecture :
 [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) at
 commit `54914c8e4fcb429392af49d784274db329ae9feb` (`FormalConjectures/ErdosProblems/540.lean`),
 copied in the same source form. The first conjunct is the upper bound, the second says it is
-attained (by $\{1,\dots,k\}$). Since $k(k+1)$ is even, $k(k+1) < 2p$ is $k(k+1)/2 < p$.
+attained (by $\lbrace 1,\dots,k\rbrace$). Since $k(k+1)$ is even, $k(k+1) < 2p$ is $k(k+1)/2 < p$.
 
 ## Layout
 
